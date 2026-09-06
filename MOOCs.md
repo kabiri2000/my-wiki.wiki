@@ -300,5 +300,101 @@ MOOCs با وجود مزایای قابل‌توجه، با چالش‌های ا
 در نهایت، برنامه‌ریزی آموزش از دور در عصر MOOCs نیازمند رویکردی کل‌نگر است که در آن فناوری، طراحی آموزشی و سیاست‌گذاری نهادی به‌طور هماهنگ عمل کنند. موفقیت در این عرصه مستلزم آن است که از یک سو، فرصت‌های بی‌نظیر مقیاس‌پذیری و دسترسی همگانی MOOCs را مغتنم بشماریم و از سوی دیگر، چالش‌های طراحی آموزشی، ارزیابی و حفظ انگیزه یادگیرندگان را با راه‌حل‌های مبتنی بر شواهد پاسخ دهیم.
 
 ---
+## منابع
+منابع داخلی
+
+    اشرفی، س.، آراسته، ح.، زین‌آبادی، ح.، و عباسیان، ح. (۱۳۹۷). واکاوی الزام‌های اجرایی دوره‌های برخط آزاد انبوه (موک) در دانشگاه پیام نور از منظر فنی و تکنولوژی. فصلنامه فناوری آموزش و یادگیری، ۴(۱۴)، ۱۰۵-۱۳۱.
+
+    اشرفی، س.، آراسته، ح.، زین‌آبادی، ح.، و عباسیان، ح. (۱۳۹۹). واکاوی الزام‌های اجرایی دوره‌های برخط آزاد انبوه (موک) در دانشگاه پیام نور از منظر پداگوژی. فصلنامه پژوهش و برنامه‌ریزی در آموزش عالی، ۲۷(1)، ۵۳-۸۰.
+
+    بدلی، م.، حاتمی، ج.، و شاهعلی‌زاده، م. (۱۴۰۳). اثربخشی دوره‌های موک مبتنی بر اصول مبنایی آموزش مریل بر یادگیری و خودکارآمدی تدریس دانشگاهی. دوفصلنامه مطالعات برنامه درسی آموزش عالی، ۱۵(۲۹)، ۳۶۴-۳۷۸.
+
+    برزه‌کار، آ.، کریمیان، ز.، و محرابی، م. (۱۴۰۳). بررسی وضعیت موجود و مطلوب عوامل مؤثر بر مشارکت دانشگاه‌های علوم پزشکی در توسعه دوره‌های آزاد گسترده آنلاین از دیدگاه متخصصان آموزش مجازی. پژوهش در آموزش علوم پزشکی، ۱۶(1)، ۱-۱۱.
+
+    تاری، ف.، تاری، ن.، و جوادی‌پور، م. (۱۴۰۲). بررسی دیدگاه اساتید و متخصصان علوم تربیتی نسبت به موک‌ها. فصلنامه فناوری آموزش، ۱۷(2)، ۳۴-۵۴.
+
+    جعفری، ا.، فتحی واجارگاه، ک.، عارفی، م.، و رضایی‌زاده، م. (۱۳۹۸). تدوین الگویی برای برنامه درسی مبتنی بر موک در آموزش عالی با استفاده از نظریه داده بنیاد (مورد مطالعه آموزش عالی ایران). فصلنامه علمی فناوری آموزش، ۱۳(۳)، ۵۸۱-۵۹۳.
+
+    جعفری، ا. (۱۴۰۴). برنامه درسی آموزش عالی ایران مبتنی بر سی‌موک (cMOOC) در دوره جدید عادی. فصلنامه علمی فناوری آموزش، ۱۹(۲)، ۴۰۵-۴۲۴.
+
+    رجبیان ده‌زیره، م.، ستوده آرانی، ح.، مهتری آرانی، م.، و باغبانی، ا. (۱۴۰۳). تأثیر آموزش از راه دور مبتنی بر فناوری موک بر عملکرد یادگیری، خودآگاهی هیجانی و تفکر سطح بالای دانشجویان. راهبردهای آموزش در علوم پزشکی، ۱۳(۳)، ۲۲۲-۲۳۴.
+
+    رونقی، م. ح. (۱۳۹۸). ارزیابی پذیرش دوره‌های برخط آزاد گسترده (موک): مطالعه دانشجویان علوم پزشکی شیراز. مجله اطلاع‌رسانی پزشکی نوین، ۶(۱)، ۲۲-۳۱.
+
+    شرزه‌ای، ف.، خطیب زنجانی، ن.، معصومی‌فرد، م.، سرمدی، م. ر.، و پوراصغر، ن. (۱۴۰۲). سیمای پژوهش‌های حوزه موک در ایران و جهان. فصلنامه علمی فناوری آموزش، ۱۷(2)، ۲۶۵-۲۷۸.
+
+    شرزه‌ای، ف.، خطیب زنجانی، ن.، معصومی‌فرد، م.، سرمدی، م. ر.، و پوراصغر، ن. (۱۴۰۲). شناسایی مؤلفه‌های محیط یادگیری شخصی‌شده در آموزش مهندسی با فناوری هیبریدموک. فصلنامه آموزش مهندسی ایران، ۲۵(99)، ۱۱۸-۱۲۸.
+
+    شیخ بگلو، ی.، محمدی، ف.، و شیخ بگلو، س. (۱۳۹۵). موک (MOOC) و نقش آن در توسعه آموزش‌های فنی و حرفه‌ای. در پنجمین همایش ملی و چهارمین همایش بین‌المللی مهارت‌آموزی و اشتغال (صص. ۱-۱۰).
+
+    عابدینی بلترک، م.، صالحی عمران، ا.، و کلبادی‌نژاد، ن. (۱۴۰۱). ساخت و اعتباریابی مقیاس برنامه درسی مبتنی بر موک در آموزش عالی. فصلنامه علمی فناوری آموزش، ۱۷(۱)، ۵۱-۶۸.
+
+    کلبادی‌نژاد، ن.، عابدینی بلترک، م.، و صالحی عمران، ا. (۱۴۰۲). امکان‌سنجی برنامه درسی مبتنی بر موک در آموزش عالی (مورد مطالعه: دانشگاه مازندران). فصلنامه علمی آموزش علوم دریایی، ۱۰(۳۴)، ۴۳-۵۳.
+
+    معینی کیا، م.، آریانی، ا.، زاهد بابلیان، ع.، موسوی، ط.، و کاظمی، س. (۱۳۹۶). مطالعه عوامل مؤثر بر اجرای دوره‌های همگانی آموزش آزاد درون‌خطی (موک) در آموزش عالی: پژوهش آمیخته. راهبردهای آموزش در علوم پزشکی، ۹(۶)، ۴۵۸-۴۷۰.
+
+    ملکی‌پور، ا. (۱۴۰۰). چرخش ۱۸۰ درجه‌ای از پارادایم آموزش به پارادایم یادگیری: رهیافتی در برهه پاندمی کووید-۱۹. فصلنامه علمی-پژوهشی توسعه آموزش جندی‌شاپور، ۱۲(۱)، ۳۰-۴۲.
+
+    موسوی امیری، س. ط.، و زین‌آبادی، ح. ر. (۱۳۹۶). تأملی بر دوره‌های موک در نظام آموزش عالی ایران؛ چالش‌ها و راهکارها. فصلنامه نوآوری و ارزش‌آفرینی، ۶(۱۲)، ۴۱-۵۷.
+
+منابع خارجی
+
+    Anders, A. (2015). Theories and applications of massive online open courses (MOOCs): The case for hybrid design. The International Review of Research in Open and Distributed Learning, 16(6). https://doi.org/10.19173/irrodl.v16i6.2185
+
+    Anderson, T., & Dron, J. (2011). Three generations of distance education pedagogy. International Review of Research in Open and Distributed Learning, 12(3), 80-97. https://doi.org/10.19173/irrodl.v12i3.890
+
+    Bakki, A., & Oubahssi, L. (2021, April). A Moodle-centric Model and Authoring Tool for cMOOC-Type Courses. In CSEDU (1) (pp. 545-556). https://www.scitepress.org/PublishedPapers/2021/104391/104391.pdf
+
+    Baturay, M. H. (2015). An overview of the world of MOOCs. Procedia-Social and Behavioral Sciences, 174, 427-433. https://doi.org/10.1016/j.sbspro.2015.01.685
+
+    Brahimi, T., & Sarirete, A. (2015). Learning outside the classroom through MOOCs. Computers in human Behavior, 51, 604-609. https://doi.org/10.1016/j.chb.2015.03.013
+
+    Conole, G. (2015). Designing effective MOOCs. Educational Media International, 52(4), 239-252. https://doi.org/10.1080/09523987.2015.1125989
+
+    Cormier, D. (2008, October 2). The CCK08 MOOC – Connectivism course, 1/4 way. Dave's Educational Blog. https://davecormier.com/edblog/2008/10/02/the-cck08-mooc-connectivism-course-14-way/
+
+    Downes, S. (2012). Connectivism and connective knowledge: Essays on meaning and learning networks. National Research Council Canada. https://www.downes.ca/files/books/Connective_Knowledge-19May2012.pdf
+
+    Impey, C., & Formanek, M. (2021). MOOCS and 100 Days of COVID: Enrollment surges in massive open online astronomy classes during the coronavirus pandemic. Social Sciences & Humanities Open, 4(1), 100177. https://doi.org/10.1016/j.ssaho.2021.100177
+
+    Jafari, E. (2025). cMOOC in Iranian higher education curriculum in the new normal era. Interactive Learning Environments, 1-17. https://doi.org/10.1080/10494820.2025.2472285
+
+    Jordan, K., & Goshtasbpour, F. (2022). JIME virtual special collection–2012 to 2022: The decade of the MOOC. https://www.repository.cam.ac.uk/bitstreams/9de293ae-73ee-46fa-a2e6-4f6bcf8dcf86/download
+
+    Kizilcec, R. F., Reich, J., Yeomans, M., Dann, C., Brunskill, E., Lopez, G., ... & Tingley, D. (2020). Scaling up behavioral science interventions in online education. Proceedings of the National Academy of Sciences, 117(26), 14900-14905. https://doi.org/10.1073/pnas.1921417117
+
+    Kop, R., Fournier, H., & Mak, J. S. F. (2011). A pedagogy of abundance or a pedagogy to support human beings? Participant support on massive open online courses. International Review of Research in Open and Distributed Learning, 12(7), 74-93. https://doi.org/10.19173/irrodl.v12i7.1041
+
+    Liyanagunawardena, T. R., Adams, A. A., & Williams, S. A. (2013). MOOCs: A systematic study of the published literature 2008-2012. International review of research in open and distributed learning, 14(3), 202-227. https://doi.org/10.19173/irrodl.v14i3.1455
+
+    McAuley, A., Stewart, B., Siemens, G., & Cormier, D. (2010). The MOOC model for digital practice. University of Prince Edward Island. https://www.oerknowledgecloud.org/archive/MOOC_Final.pdf
+
+    Moore, M. G., & Kearsley, G. (2011). Distance education: A systems view of online learning (3rd ed.). Wadsworth Cengage Learning.
+
+    Peter, S., & Deimann, M. (2013). On the role of openness in education: A historical reconstruction. Open praxis, 5(1), 7-14. https://doi.org/10.5944/openpraxis.5.1.23
+
+    Rahayu, N. W., Adi, A. N., Ferdiana, R., & Kusumawardani, S. S. (2024). Nonlinear Learning Path: A Systematic Review. Turkish Online Journal of Distance Education, 25(4), 143-161. https://dergipark.org.tr/en/download/article-file/3359862
+
+    Ratnasari, W., Chou, T. C., & Huang, C. H. (2025). From hype to reality: the changing landscape of MOOC research. Library Hi Tech, 43(2-3), 638-663. https://doi.org/10.1108/LHT-07-2023-0320
+
+    Reich, J. (2015). Rebooting MOOC research. Science, 347(6217), 34-35. https://doi.org/10.1126/science.1261627
+
+    Shah, D., Pickard, L., & Ma, R. (2021, December 14). By the numbers: MOOCs in 2021. Class Central. https://www.classcentral.com/report/mooc-stats-2021/
+
+    Siemens, G. (2005). Connectivism: A learning theory for the digital age. International Journal of Instructional Technology and Distance Learning, 2(1), 3–10. https://jotamac.typepad.com/jotamacs_weblog/files/Connectivism.pdf
+
+    Stevens, V. (2013). What's with the MOOCs? TESL-EJ, 16(4), 1–14. https://tesl-ej.org/wordpress/issues/volume16/ej64/ej64int/
+
+    UNESCO. (2002). Forum on the impact of open courseware for higher education in developing countries: Final report. UNESCO. https://unesdoc.unesco.org/ark:/48223/pf0000128515
+
+    Yuan, L., & Powell, S. (2013). MOOCs and open education: Implications for higher education. CETIS White Paper. University of Bolton. http://publications.cetis.org.uk/2013/667
+
+---
 **[← صفحهٔ متاورس (Metaverse)](https://github.com/kabiri2000/my-wiki/wiki/Metaverse)** | **[صفحهٔ اصلی ویکی](https://github.com/kabiri2000/my-wiki/wiki)**
+
+<style>
+p, div, .markdown-body {
+    text-align: justify !important;
+}
+</style>
 </div>
