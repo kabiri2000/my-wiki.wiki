@@ -8,7 +8,9 @@
 
 در چشم‌انداز به سرعت در حال تحول آموزش عالی، ظهور دوره‌های آزاد گسترده آنلاین (Massive Open Online Courses یا MOOCs) را می‌توان یک نوآوری مهم و در عین حال پرچالش دانست. این پدیده که ریشه در ایده‌آل‌های دموکراتیزه کردن آموزش و دسترسی همگانی به منابع دانش دارد، مرزهای سنتی برنامه‌ریزی آموزشی، طراحی آموزشی و مدیریت راهبردی در نظام‌های یادگیری از دور را به طور بنیادین دگرگون ساخته است (Brahimi & Sarirete, 2015).
 
-![پوستر مفهومی موک](https://commons.wikimedia.org/wiki/File:MOOC_poster_mathplourde.jpg)
+![پوستر مفهومی موک](https://upload.wikimedia.org/wikipedia/commons/c/cb/MOOC_poster_mathplourde.jpg)
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/MOOC_poster_mathplourde.jpg" alt="پوستر مفهومی موک" width="350" align="right">
 
 ![پوستری که مفاهیم کلیدی دوره‌های آزاد انبوه برخط (موک) را به تصویر می‌کشد.](https://upload.wikimedia.org/wikipedia/commons/7/73/MOOC_poster_mathplourde.jpg)
 
