@@ -322,4 +322,6 @@
 - Tlili, A., Huang, R., Shehata, B., Adarkwah, M. A., Bozkurt, A., Metwally, A. H., ... & Burgos, D. (2022). Is Metaverse in education a blessing or a curse: A combined content and bibliometric analysis. **Smart Learning Environments, 9**(1), 24. https://link.springer.com/content/pdf/10.1186/s40561-022-00205-x.pdf
 - Wang, C., Chen, X., Yu, T., Liu, Y., & Jing, Y. (2024). Education reform and change driven by digital technology: A bibliometric study from a global perspective. **Humanities and Social Sciences Communications, 11**(1), 1-17. https://www.nature.com/articles/s41599-024-02717-y.pdf
 
+---
+**[← صفحهٔ موک (MOOCs)](https://github.com/kabiri2000/my-wiki/wiki/MOOCs)** | **[صفحهٔ اصلی ویکی](https://github.com/kabiri2000/my-wiki/wiki)**
 </div>
