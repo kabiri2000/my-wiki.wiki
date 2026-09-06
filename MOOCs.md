@@ -125,9 +125,7 @@ xMOOCs که حرف «x» در آن‌ها به کلمه eXtended (گسترش‌�
 
 ### ۶-۱. کاربردها در آموزش عالی، توسعه حرفه‌ای و یادگیری مادام‌العمر
 
-<a href="https://upload.wikimedia.org/wikipedia/commons/4/47/Tournage_WikiMOOC_02.JPG" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Tournage_WikiMOOC_02.JPG" alt="تولید محتوای ویدئویی برای دوره‌های موک" width="350" align="right" onerror="this.style.display='none'"></a>
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Tournage_WikiMOOC_02.JPG" alt="تولید محتوای ویدئویی برای دوره‌های موک" width="300" align="right">
+![alt](https://upload.wikimedia.org/wikipedia/commons/4/47/Tournage_WikiMOOC_02.JPG)
 
 یکی از وعده‌های اصلی MOOCs، فراهم‌ساختن دسترسی همگانی به آموزش باکیفیت بوده است و شواهد نشان می‌دهد که این دوره‌ها در حوزه‌های گوناگونی به‌کار گرفته شده‌اند (Yuan & Powell, 2013). در آموزش عالی، دانشگاه‌ها از MOOCs به‌عنوان مکمل دروس حضوری، ابزاری برای بازاریابی آموزشی و بستری برای ارائه ریزاعتبار (Micro-credential) بهره برده‌اند (Baturay, 2015). برای نمونه، پلتفرم‌هایی مانند Coursera و edX دوره‌هایی را با مشارکت دانشگاه‌های برتر جهان عرضه می‌کنند که به یادگیرندگان امکان می‌دهد بدون نیاز به حضور فیزیکی، به محتوای آموزشی باکیفیت دسترسی داشته باشند (Liyanagunawardena et al., 2013).
 
