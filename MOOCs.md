@@ -1,4 +1,4 @@
-<div dir="rtl">
+<div dir="rtl" style="text-align: justify;">
 
 # 🎓 موک (MOOCs) در آموزش از دور: تحول، گونه‌شناسی و چالش‌ها
 
