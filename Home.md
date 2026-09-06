@@ -4,8 +4,8 @@
 
 به صفحه‌ پروژه‌ ویکی شخصی من خوش آمدید. در اینجا دو صفحه‌ تخصصی درباره‌ موضوعات زیر را آماده شده‌است:
 
-- **[🎓 صفحه‌ی موک (MOOCs)](https://github.com/kabiri2000/my-wiki/wiki/MOOCs)**
-- **[🌐 صفحه‌ی متاورس (Metaverse)](https://github.com/kabiri2000/my-wiki/wiki/Metaverse)**
+- **[🎓 صفحه‌ موک (MOOCs)](https://github.com/kabiri2000/my-wiki/wiki/MOOCs)**
+- **[🌐 صفحه‌ متاورس (Metaverse)](https://github.com/kabiri2000/my-wiki/wiki/Metaverse)**
 
 ---
 
