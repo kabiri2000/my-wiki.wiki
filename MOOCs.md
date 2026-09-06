@@ -353,9 +353,4 @@ MOOCs با وجود مزایای قابل‌توجه، با چالش‌های ا
 ---
 **[← صفحهٔ متاورس (Metaverse)](https://github.com/kabiri2000/my-wiki/wiki/Metaverse)** | **[صفحهٔ اصلی ویکی](https://github.com/kabiri2000/my-wiki/wiki)**
 
-<style>
-p, div, .markdown-body {
-    text-align: justify !important;
-}
-</style>
 </div>
